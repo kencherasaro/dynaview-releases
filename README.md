@@ -6,8 +6,6 @@ Connect with any AWS profile, browse tables across several accounts at once, que
 
 [![Download the latest release](https://img.shields.io/github/v/release/kencherasaro/dynaview-releases?label=download&style=for-the-badge)](https://github.com/kencherasaro/dynaview-releases/releases/latest)
 
-<a href="https://buymeacoffee.com/YOUR_USERNAME"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="40"></a>
-
 ---
 
 ## Install
@@ -48,7 +46,3 @@ DynaView talks only to AWS, using the credentials already on your Mac, and to Gi
 ## Feedback
 
 Found a bug or have an idea? [Open an issue](https://github.com/kencherasaro/dynaview-releases/issues).
-
-## Support
-
-DynaView is free. If it saves you time, you can [buy me a coffee](https://buymeacoffee.com/YOUR_USERNAME) ☕
